@@ -2,12 +2,18 @@
 
 Um aplicativo moderno de anotações focado em Markdown, executado de forma totalmente local (*local-first*) utilizando um banco de dados SQLite. Possui suporte nativo à internacionalização com foco em PT-BR.
 
+Tema escuro:
+<img width="1195" height="799" alt="image" src="https://github.com/user-attachments/assets/e24994e5-afc4-475f-b054-6973c6b47fd9" />
+
+Tema claro:
+<img width="1195" height="794" alt="image" src="https://github.com/user-attachments/assets/0d7b1996-7171-4e34-b5ff-26d21db23574" />
+
 ## Principais Funcionalidades
 
 - Interface intuitiva baseada em notas Markdown.
-- Suporte a rich text através do editor Tiptap.
+- Atalho universal para notas rápidas (padrão: ctrl+shift+i)
 - Aplicação 100% offline (seus dados ficam na sua máquina).
-- Suporte nativo ao modo escuro e i18n (Português do Brasil).
+- Adicione fotos ou vídeos
 
 ## Tecnologias Utilizadas
 
