@@ -1,0 +1,125 @@
+{
+  "app": {
+    "name": "AnotaAqui"
+  },
+  "sidebar": {
+    "allNotes": "All Notes",
+    "unfiled": "Unfiled Notes",
+    "folders": "FOLDERS",
+    "tags": "TAGS",
+    "trash": "Trash",
+    "search": "Search...",
+    "sortUpdated": "Updated",
+    "sortCreated": "Created",
+    "sortTitle": "Title",
+    "newNote": "New Note",
+    "createFromQuery": "Create '{{query}}'",
+    "pin": "Pin",
+    "unpin": "Unpin",
+    "pinned": "Pinned",
+    "noNotes": "No notes",
+    "toggle": "Toggle sidebar",
+    "newFolderPrompt": "New Folder Name:",
+    "renameFolderPrompt": "Rename to:",
+    "deleteFolderConfirm": "Are you sure you want to delete this folder and trash its notes?",
+    "emptyTrashConfirm": "Permanently delete all items in trash?",
+    "emptyTrashAction": "Empty",
+    "moveFolderPrompt": "Move to folder:"
+  },
+  "editor": {
+    "placeholder": "Start writing here.",
+    "empty": "Select or create a note to begin.",
+    "untitled": "Untitled",
+    "brokenImage": "Image not found",
+    "relinkImage": "Re-link image",
+    "imageResized": "Image resized to 1920px",
+    "imageTooBig": "Image exceeds 10MB limit",
+    "conflict": {
+      "title": "File modified externally",
+      "keepMine": "Keep my version",
+      "loadTheirs": "Load external version",
+      "viewDiff": "View diff",
+      "closeDiff": "Close diff"
+    },
+    "codeBlock": {
+      "copy": "Copy code block",
+      "copyAction": "Copy"
+    },
+    "toolbar": {
+      "heading": "Heading",
+      "headingNormal": "Normal",
+      "headingH1": "Heading 1",
+      "headingH2": "Heading 2",
+      "headingH3": "Heading 3",
+      "bold": "Bold",
+      "italic": "Italic",
+      "strikethrough": "Strikethrough",
+      "code": "Inline code",
+      "bulletList": "Bullet list",
+      "numberedList": "Numbered list",
+      "taskList": "Task list",
+      "link": "Link",
+      "image": "Image",
+      "horizontalRule": "Horizontal rule",
+      "codeBlock": "Code block",
+      "blockquote": "Blockquote",
+      "moreOptions": "More formatting options"
+    },
+    "tags": {
+      "placeholder": "Add tag...",
+      "label": "Tags"
+    }
+  },
+  "vault": {
+    "notConfigured": "Vault not configured. Click to select a folder.",
+    "selectButton": "Select folder",
+    "bakRecovery": {
+      "title": "Recover corrupted notes",
+      "message": "{{count}} note(s) may be recoverable from backup. Open recovery dialog?",
+      "confirm": "Open recovery"
+    }
+  },
+  "hotkey": {
+    "registrationFailed": "Global shortcut {{shortcut}} could not be registered."
+  },
+  "settings": {
+    "title": "Settings",
+    "close": "Close",
+    "general": {
+      "label": "General",
+      "minimizeToTray": "Minimize to tray on close",
+      "startOnBoot": "Start with Windows"
+    },
+    "theme": {
+      "label": "Theme",
+      "system": "System default",
+      "light": "Light",
+      "dark": "Dark"
+    },
+    "vault": {
+      "label": "Vault folder",
+      "change": "Change folder...",
+      "migrationPrompt": "Move existing notes to new folder?"
+    },
+    "hotkey": {
+      "label": "Global shortcut",
+      "hint": "Click and press a key combination",
+      "capturing": "Press keys...",
+      "conflict": "Shortcut could not be registered — try another combination"
+    },
+    "autosave": {
+      "label": "Autosave delay",
+      "unit": "ms",
+      "restartNote": "Takes effect after restart"
+    },
+    "trash": {
+      "label": "Auto-empty trash after",
+      "unit": "days"
+    },
+    "language": {
+      "label": "Language",
+      "ptBR": "Português (Brasil)",
+      "enUS": "English (US)"
+    }
+  }
+}

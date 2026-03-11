@@ -1,0 +1,297 @@
+.editorWrapper {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  background-color: var(--app-bg, #ffffff);
+  overflow: hidden;
+}
+
+.editorHost {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  position: relative;
+}
+
+.editorWrapper :global(.ProseMirror) {
+  box-sizing: border-box;
+  outline: none;
+  padding: 48px 64px;
+  max-width: 800px;
+  margin: 0 auto;
+  flex: 1;
+  width: 100%;
+  min-height: 300px;
+  line-height: 1.6;
+  font-size: 16px;
+  color: var(--text-color);
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+.editorWrapper :global(.ProseMirror p) {
+  margin-top: 0.25em;
+  margin-bottom: 0.25em;
+}
+
+.editorWrapper :global(.ProseMirror p.is-editor-empty:first-child::before) {
+  content: attr(data-placeholder);
+  color: var(--text-muted, #5f6368);
+  float: left;
+  pointer-events: none;
+  height: 0;
+}
+
+.editorWrapper :global(.ProseMirror h1:first-child) {
+  font-size: 2.5em;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  color: var(--text-color);
+  border-bottom: none;
+}
+
+.editorWrapper :global(.ProseMirror h1) {
+  font-size: 2em;
+  font-weight: 700;
+  margin: 1em 0 0.5em;
+}
+
+.editorWrapper :global(.ProseMirror h2) {
+  font-size: 1.5em;
+  font-weight: 600;
+  margin: 0.75em 0;
+}
+
+.editorWrapper :global(.ProseMirror h3) {
+  font-size: 1.25em;
+  font-weight: 600;
+  margin: 0.83em 0;
+}
+
+.editorWrapper :global(.ProseMirror blockquote) {
+  border-left: 3px solid var(--text-muted, #5f6368);
+  padding-left: 12px;
+  margin: 8px 0;
+  color: var(--text-muted, #5f6368);
+}
+
+.editorWrapper :global(.ProseMirror code) {
+  background: rgba(0, 0, 0, 0.07);
+  border-radius: 3px;
+  padding: 2px 4px;
+  font-family: monospace;
+  font-size: 0.9em;
+}
+
+.editorWrapper :global(.ProseMirror pre) {
+  background: #f6f8fa;
+  border-radius: 6px;
+  padding: 16px;
+  overflow-x: auto;
+  margin: 8px 0;
+}
+
+.editorHost:hover .codeBlockCopyButton,
+.editorHost:focus-within .codeBlockCopyButton {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.codeBlockOverlay {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 1;
+}
+
+.codeBlockCopyButton {
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.92);
+  color: inherit;
+  cursor: pointer;
+  font-size: 12px;
+  line-height: 1;
+  padding: 6px 8px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 120ms ease;
+}
+
+.editorWrapper :global(.ProseMirror ul) {
+  list-style-type: disc;
+  padding-left: 24px;
+}
+
+.editorWrapper :global(.ProseMirror ol) {
+  list-style-type: decimal;
+  padding-left: 24px;
+}
+
+.editorWrapper :global(.ProseMirror li) {
+  margin: 4px 0;
+}
+
+/* Task Lists (Checkboxes) Styling */
+.editorWrapper :global(.ProseMirror ul[data-type="taskList"]),
+.editorWrapper :global(.ProseMirror ul:has(input[type="checkbox"])) {
+  list-style: none;
+  padding: 0;
+}
+
+.editorWrapper :global(.ProseMirror li[data-type="taskItem"]),
+.editorWrapper :global(.ProseMirror li:has(input[type="checkbox"])) {
+  display: flex !important;
+  flex-direction: row;
+  align-items: flex-start;
+  margin: 4px 0;
+}
+
+.editorWrapper :global(.ProseMirror li[data-type="taskItem"] > label),
+.editorWrapper :global(.ProseMirror li:has(input[type="checkbox"]) > label) {
+  flex: 0 0 auto;
+  margin-right: 8px;
+  margin-top: 5px; /* Alinha o checkbox */
+  display: flex;
+  align-items: center;
+  user-select: none;
+  cursor: pointer;
+}
+
+.editorWrapper :global(.ProseMirror li[data-type="taskItem"] > label > input[type="checkbox"]),
+.editorWrapper :global(.ProseMirror li:has(input[type="checkbox"]) > label > input[type="checkbox"]) {
+  cursor: pointer;
+  margin: 0;
+  width: 1.1em;
+  height: 1.1em;
+  accent-color: var(--primary-color, #3b82f6);
+}
+
+.editorWrapper :global(.ProseMirror li[data-type="taskItem"] > div),
+.editorWrapper :global(.ProseMirror li:has(input[type="checkbox"]) > div) {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.editorWrapper :global(.ProseMirror li[data-type="taskItem"] > div > p),
+.editorWrapper :global(.ProseMirror li:has(input[type="checkbox"]) > div > p) {
+  margin: 0;
+  line-height: var(--line-height, 1.6);
+}
+
+/* Riscado quando checked */
+.editorWrapper :global(.ProseMirror li[data-type="taskItem"][data-checked="true"] > div),
+.editorWrapper :global(.ProseMirror li:has(input[type="checkbox"]:checked) > div) {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.editorWrapper :global(.ProseMirror hr) {
+  border: none;
+  border-top: 2px solid var(--text-muted, #5f6368);
+  margin: 16px 0;
+}
+
+.editorFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 6px 24px;
+  border-top: 1px solid var(--border-color, #e2e8f0);
+  background: var(--app-bg-light, #f6f7f8);
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted, #94a3b8);
+}
+
+.editorFooterLeft {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+.editorFooterRight {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* GitHub dark theme override for syntax highlighting */
+:global([data-theme="dark"]) :global(.hljs) {
+  background: #0d1117;
+  color: #c9d1d9;
+}
+
+/* Tag Input Styles */
+.editorTags {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  background: rgba(0, 0, 0, 0.05);
+  padding: 4px 8px;
+  border-radius: 6px;
+  min-height: 28px;
+}
+
+.tagChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: var(--primary-color, #137fec);
+  color: #fff;
+  border-radius: 9999px;
+  padding: 2px 8px;
+  font-size: 10px;
+  font-weight: 500;
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+.tagRemove {
+  background: transparent;
+  border: none;
+  color: rgba(255, 255, 255, 0.7);
+  cursor: pointer;
+  padding: 0;
+  margin: 0;
+  font-size: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 12px;
+  height: 12px;
+  transition: color 0.15s;
+}
+
+.tagRemove:hover {
+  color: #fff;
+}
+
+.tagInput {
+  background: transparent;
+  border: none;
+  color: var(--text-color, #1e293b);
+  font-size: 11px;
+  outline: none;
+  padding: 2px 4px;
+  width: 100px;
+  text-transform: none;
+}
+
+.tagInput::placeholder {
+  color: var(--text-muted, #94a3b8);
+}
+
+@media (max-width: 768px) {
+  .editorWrapper :global(.ProseMirror) {
+    padding: 32px 24px;
+  }
+}

@@ -1,0 +1,96 @@
+:root {
+  --app-bg: #ffffff;
+  --app-bg-light: #f6f7f8;
+  --text-color: #0f172a; /* slate-900 */
+  --text-muted: #64748b; /* slate-500 */
+  --border-color: #e2e8f0; /* slate-200 */
+  --sidebar-bg: #1a242f; /* always dark */
+  --sidebar-text: #f1f5f9; /* slate-100 */
+  --sidebar-text-muted: #94a3b8; /* slate-400 */
+  --sidebar-border: rgba(255, 255, 255, 0.05); /* white/5 */
+  --selected-bg: #e8f0fe;
+  --sidebar-selected-bg: rgba(19, 127, 236, 0.2); /* primary/20 */
+  --highlight-bg: #fce8b2;
+  --primary-color: #137fec;
+  --danger-color: #dc2626; /* red-600 */
+}
+
+/* CSS-level dark mode */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --app-bg: #101922; /* background-dark */
+    --app-bg-light: #101922;
+    --text-color: #f1f5f9; /* slate-100 */
+    --text-muted: #94a3b8;
+    --border-color: rgba(255, 255, 255, 0.1);
+    --sidebar-bg: #1a242f;
+    --sidebar-text: #f1f5f9;
+    --sidebar-text-muted: #94a3b8;
+    --sidebar-border: rgba(255, 255, 255, 0.05);
+    --selected-bg: rgba(255, 255, 255, 0.1);
+    --sidebar-selected-bg: rgba(19, 127, 236, 0.2);
+    --highlight-bg: #5f4e24;
+    --primary-color: #137fec;
+    --danger-color: #dc2626;
+  }
+}
+
+/* JS-controlled dark mode */
+[data-theme='dark'] {
+  --app-bg: #101922;
+  --app-bg-light: #101922;
+  --text-color: #f1f5f9;
+  --text-muted: #94a3b8;
+  --border-color: rgba(255, 255, 255, 0.1);
+  --sidebar-bg: #1a242f;
+  --sidebar-text: #f1f5f9;
+  --sidebar-text-muted: #94a3b8;
+  --sidebar-border: rgba(255, 255, 255, 0.05);
+  --selected-bg: rgba(255, 255, 255, 0.1);
+  --sidebar-selected-bg: rgba(19, 127, 236, 0.2);
+  --highlight-bg: #5f4e24;
+  --primary-color: #137fec;
+  --danger-color: #dc2626;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: var(--text-color);
+  background-color: var(--app-bg);
+  overflow: hidden;
+}
+
+#root {
+  height: 100%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button, input, select {
+  font-family: inherit;
+  color: inherit;
+}
+
+.sidebar-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+
+.sidebar-scroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+.sidebar-note-actions {
+  display: none !important;
+}
+
+.sidebar-note:hover .sidebar-note-actions,
+.sidebar-note:focus-within .sidebar-note-actions {
+  display: flex !important;
+}

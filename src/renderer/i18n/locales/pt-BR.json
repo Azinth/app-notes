@@ -1,0 +1,125 @@
+{
+  "app": {
+    "name": "AnotaAqui"
+  },
+  "sidebar": {
+    "allNotes": "Todas as notas",
+    "unfiled": "Sem pasta",
+    "folders": "PASTAS",
+    "tags": "TAGS",
+    "trash": "Lixeira",
+    "search": "Buscar...",
+    "sortUpdated": "Atualizado em",
+    "sortCreated": "Criado em",
+    "sortTitle": "Título",
+    "newNote": "Nova nota",
+    "createFromQuery": "Criar '{{query}}'",
+    "noNotes": "Nenhuma nota",
+    "pin": "Fixar",
+    "unpin": "Desafixar",
+    "pinned": "Fixado",
+    "toggle": "Alternar barra lateral",
+    "newFolderPrompt": "Nome da nova pasta:",
+    "renameFolderPrompt": "Renomear pasta para:",
+    "deleteFolderConfirm": "Tem certeza que deseja excluir esta pasta e enviar as notas para a lixeira?",
+    "emptyTrashConfirm": "Excluir permanentemente todos os itens da lixeira?",
+    "emptyTrashAction": "Esvaziar",
+    "moveFolderPrompt": "Mover nota para a pasta:"
+  },
+  "editor": {
+    "placeholder": "Comece a escrever aqui.",
+    "empty": "Selecione ou crie uma nota para começar.",
+    "untitled": "Sem título",
+    "brokenImage": "Imagem não encontrada",
+    "relinkImage": "Reconectar imagem",
+    "imageResized": "Imagem redimensionada para 1920px",
+    "imageTooBig": "Imagem excede o limite de 10MB",
+    "conflict": {
+      "title": "Arquivo modificado externamente",
+      "keepMine": "Manter minha versão",
+      "loadTheirs": "Carregar versão externa",
+      "viewDiff": "Ver diferenças",
+      "closeDiff": "Fechar diferenças"
+    },
+    "codeBlock": {
+      "copy": "Copiar bloco de código",
+      "copyAction": "Copiar"
+    },
+    "toolbar": {
+      "heading": "Título",
+      "headingNormal": "Normal",
+      "headingH1": "Título 1",
+      "headingH2": "Título 2",
+      "headingH3": "Título 3",
+      "bold": "Negrito",
+      "italic": "Itálico",
+      "strikethrough": "Tachado",
+      "code": "Código inline",
+      "bulletList": "Lista com marcadores",
+      "numberedList": "Lista numerada",
+      "taskList": "Lista de tarefas",
+      "link": "Link",
+      "image": "Imagem",
+      "horizontalRule": "Linha horizontal",
+      "codeBlock": "Bloco de código",
+      "blockquote": "Citação",
+      "moreOptions": "Mais opções de formatação"
+    },
+    "tags": {
+      "placeholder": "Adicionar tag...",
+      "label": "Tags"
+    }
+  },
+  "vault": {
+    "notConfigured": "Vault não configurado. Clique para selecionar uma pasta.",
+    "selectButton": "Selecionar pasta",
+    "bakRecovery": {
+      "title": "Recuperar notas corrompidas",
+      "message": "{{count}} nota(s) pode(m) ser recuperável(is) do backup. Abrir caixa de recuperação?",
+      "confirm": "Abrir recuperação"
+    }
+  },
+  "hotkey": {
+    "registrationFailed": "O atalho global {{shortcut}} não pôde ser registrado."
+  },
+  "settings": {
+    "title": "Configurações",
+    "close": "Fechar",
+    "general": {
+      "label": "Geral",
+      "minimizeToTray": "Minimizar para a bandeja ao fechar",
+      "startOnBoot": "Iniciar com o Windows"
+    },
+    "theme": {
+      "label": "Tema",
+      "system": "Padrão do sistema",
+      "light": "Claro",
+      "dark": "Escuro"
+    },
+    "vault": {
+      "label": "Pasta do vault",
+      "change": "Alterar pasta...",
+      "migrationPrompt": "Mover notas existentes para a nova pasta?"
+    },
+    "hotkey": {
+      "label": "Atalho global",
+      "hint": "Clique e pressione uma combinação de teclas",
+      "capturing": "Pressione as teclas...",
+      "conflict": "O atalho não pôde ser registrado — tente outra combinação"
+    },
+    "autosave": {
+      "label": "Intervalo de salvamento automático",
+      "unit": "ms",
+      "restartNote": "Tem efeito após reiniciar"
+    },
+    "trash": {
+      "label": "Esvaziar lixeira automaticamente após",
+      "unit": "dias"
+    },
+    "language": {
+      "label": "Idioma",
+      "ptBR": "Português (Brasil)",
+      "enUS": "English (US)"
+    }
+  }
+}
